@@ -138,6 +138,8 @@ Decisions along the way:
 - Association rules were **rebuilt from pre-cutoff data only**, to avoid data leakage.
 - 2,150 customers were active in both periods and bought at least one new product.
 
+![Recommender vs baselines](recommender_chart.png)
+
 | Model | Hit Rate@5 | Precision@5 | Recall@5 |
 |---|---:|---:|---:|
 | Random | 2.6% | 0.5% | 0.1% |
@@ -215,6 +217,7 @@ market-basket-next-product/
 │   ├── 03_market_basket.ipynb
 │   └── 04_next_product.ipynb
 ├── requirements.txt
+├── recommender_chart.png
 └── README.md
 ```
 
